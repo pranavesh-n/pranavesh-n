@@ -30,6 +30,10 @@
     <a href="https://www.producthunt.com/my/products">
       <img src="https://img.shields.io/badge/Product_Hunt-My_products-DA552F?style=for-the-badge&logo=producthunt&logoColor=white" alt="Product Hunt"/>
     </a>
+    &nbsp;
+    <a href="https://hub.xerj.org/contributors/pranavesh-n">
+      <img src="https://img.shields.io/badge/XERJ_Hub-Contributor-7C3AED?style=for-the-badge" alt="XERJ Hub Contributor"/>
+    </a>
   </p>
 
   <br />
@@ -69,8 +73,9 @@ I am an Electronics & Communication Engineering student at VIT Chennai who build
 
 - 💰 **Latest Build:** [**Panam Dekho**](https://panamdekho.vercel.app) — Real-time Personal Finance & Portfolio Intelligence Platform (Neo-Brutalist UI, reactive Convex backend, live Indian market data engine).
 - 🧬 **Shipped & Refining:** [**ValarchiX**](https://valarchix.vercel.app) — Personal Financial Intelligence Platform (Live & Product Hunt featured; actively refining & optimizing with new features).
-- 📌 **Cross-Platform Utility:** **Marakadhey** — Never Miss Opportunities, available as a [**Chrome Extension**](https://chromewebstore.google.com/detail/inidbaohifkncdjnondbkljhoogkhnce?utm_source=item-share-cb), an [**Edge Extension**](https://microsoftedge.microsoft.com/addons/detail/marakadhey%E2%80%93never-miss-opp/cmndbipcnkkmeojkioajenbckapcfpla) and an Android app ([**Direct APK**](https://pranaveshn.vercel.app/marakadhey_mobile.apk)).
+- 📌 **Cross-Platform Utility:** [**Marakadhey**](https://marakadhey.web.app) — Never Miss Opportunities, available as a [**Web App**](https://marakadhey.web.app), a [**Chrome Extension**](https://chromewebstore.google.com/detail/inidbaohifkncdjnondbkljhoogkhnce?utm_source=item-share-cb), an [**Edge Extension**](https://microsoftedge.microsoft.com/addons/detail/marakadhey%E2%80%93never-miss-opp/cmndbipcnkkmeojkioajenbckapcfpla) and an Android app ([**Direct APK**](https://pranaveshn.vercel.app/marakadhey_mobile.apk)).
 - 🚀 **Production & Refining Products:** [**Sikkanam**](https://sikkanam.vercel.app) (Tamil Nadu Travel Planner PWA) & [**Panam Dekho**](https://panamdekho.vercel.app) (Live investment and expense tracker PWA).
+- 🏆 **Recognition:** Selected as a contributor on the [**XERJ Corpus Hub**](https://hub.xerj.org/contributors/pranavesh-n) — my Panam Paaru commit is part of the open reference memory AI coding agents search before they write code.
 - 💼 **Industry Experience:** Former Student Intern at Danfoss Industries (Power Apps & Power BI business analytics).
 - 🎯 **Core Superpower:** Rapid product building, user-centric problem solving, and AI & LLM harness engineering.
 
@@ -187,7 +192,7 @@ A real-time personal finance and multi-asset wealth tracker built with a high-co
   <br />
 </div>
 
-🔗 **Links:** [Live Website](https://panamdekho.vercel.app) | [Product Hunt Page](https://www.producthunt.com/products/panam-paaru?launch=panam-paaru)
+🔗 **Links:** [Live Website](https://panamdekho.vercel.app) | [Product Hunt Page](https://www.producthunt.com/products/panam-paaru?launch=panam-paaru) | [Sell with Boost](https://sellwithboost.com/startups/panam-dekho-see-your-money-control-your-spending)
 
 <br />
 
@@ -210,7 +215,7 @@ A real-time personal finance and multi-asset wealth tracker built with a high-co
   <br />
 </div>
 
-🔗 **Links:** [Live Website](https://valarchix.vercel.app) | [Product Hunt Page](https://www.producthunt.com/products/valarchix)
+🔗 **Links:** [Live Website](https://valarchix.vercel.app) | [Product Hunt Page](https://www.producthunt.com/products/valarchix) | [Sell with Boost](https://sellwithboost.com/startups/valarchix)
 
 <br />
 
@@ -218,7 +223,7 @@ A real-time personal finance and multi-asset wealth tracker built with a high-co
 
 <br />
 
-### 📌 [Marakadhey — Opportunity & Reminder Utility (Web & Android Mobile)](https://chromewebstore.google.com/detail/marakadhey/inidbaohifkncdjnondbkljhoogkhnce)
+### 📌 [Marakadhey — Opportunity & Reminder Utility (Web & Android Mobile)](https://marakadhey.web.app)
 
 *Never miss opportunities & deadlines — capture on the browser, track on your phone.*
 
@@ -234,7 +239,7 @@ A real-time personal finance and multi-asset wealth tracker built with a high-co
   <br />
 </div>
 
-🔗 **Links:** [📥 Download Android APK](https://pranaveshn.vercel.app/marakadhey_mobile.apk) | [Chrome Web Store](https://chromewebstore.google.com/detail/marakadhey/inidbaohifkncdjnondbkljhoogkhnce) | [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/marakadhey%E2%80%93never-miss-opp/cmndbipcnkkmeojkioajenbckapcfpla) | [Product Hunt Launch](https://www.producthunt.com/products/marakadhey/marakadhey/launch-day?utm_source=my-products)
+🔗 **Links:** [🌐 Web App](https://marakadhey.web.app) | [📥 Download Android APK](https://pranaveshn.vercel.app/marakadhey_mobile.apk) | [Chrome Web Store](https://chromewebstore.google.com/detail/marakadhey/inidbaohifkncdjnondbkljhoogkhnce) | [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/marakadhey%E2%80%93never-miss-opp/cmndbipcnkkmeojkioajenbckapcfpla) | [Product Hunt Launch](https://www.producthunt.com/products/marakadhey/marakadhey/launch-day?utm_source=my-products) | [Sell with Boost](https://sellwithboost.com/startups/marakadhey)
 
 <br />
 
@@ -257,7 +262,7 @@ A real-time personal finance and multi-asset wealth tracker built with a high-co
   <br />
 </div>
 
-🔗 **Links:** [Live Website](https://sikkanam.vercel.app) | [Product Hunt Page](https://www.producthunt.com/products/sikkanam)
+🔗 **Links:** [Live Website](https://sikkanam.vercel.app) | [Product Hunt Page](https://www.producthunt.com/products/sikkanam) | [Sell with Boost](https://sellwithboost.com/startups/sikkanam)
 
 <br />
 
@@ -272,6 +277,32 @@ A real-time personal finance and multi-asset wealth tracker built with a high-co
 - 🎛️ **Kalman Filtering:** Adaptive noise reduction algorithm for speech signals.
 - 📊 **Spectral Post-Processing:** Spectral subtraction and noise suppression.
 - 📐 **ECE Foundation:** Mathematical modeling of non-stationary audio in MATLAB.
+
+<br />
+
+<hr />
+
+<br />
+
+<div align="center">
+  <h2>🏆 Recognition</h2>
+</div>
+
+<br />
+
+### 🧠 [XERJ Corpus Hub — Selected Contributor](https://hub.xerj.org/contributors/pranavesh-n)
+
+*My work was selected for the XERJ Corpus Hub, the open reference memory that AI coding agents search before they write code. When an agent meets the same problem, it gets this implementation back as a worked example, with the author and the repository attached.*
+
+<div align="center">
+  <br />
+  <a href="https://hub.xerj.org/contributors/pranavesh-n">
+    <img src="./xerjhub.png" width="100%" alt="Pranavesh N on XERJ Corpus Hub" />
+  </a>
+  <br />
+</div>
+
+🔗 **Links:** [XERJ Hub Contributor Profile](https://hub.xerj.org/contributors/pranavesh-n)
 
 <br />
 
